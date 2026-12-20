@@ -2585,14 +2585,6 @@
    "rise_registry": true
   },
   {
-   "downloads": 5648424,
-   "name": "aioquic",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
-   "riscv64_wheel": false,
-   "rise_registry": true
-  },
-  {
    "downloads": 5452816,
    "name": "biopython",
    "css_class": "rise",
@@ -2879,7 +2871,15 @@
    "icon": "\u2717",
    "riscv64_wheel": false,
    "rise_registry": false
+  },
+  {
+   "downloads": 4553136,
+   "name": "pinecone",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
+   "riscv64_wheel": false,
+   "rise_registry": true
   }
  ],
- "last_update": "Saturday, 19 December 2026, 10:05:11 UTC"
+ "last_update": "Sunday, 20 December 2026, 10:06:48 UTC"
 }

@@ -2569,6 +2569,14 @@
    "rise_registry": true
   },
   {
+   "downloads": 5861144,
+   "name": "harfile",
+   "css_class": "success",
+   "icon": "\u2713",
+   "riscv64_wheel": true,
+   "rise_registry": false
+  },
+  {
    "downloads": 5855527,
    "name": "shellcheck-py",
    "css_class": "rise",
@@ -2579,10 +2587,10 @@
   {
    "downloads": 5671905,
    "name": "pylsqpack",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
-   "riscv64_wheel": false,
-   "rise_registry": true
+   "css_class": "success",
+   "icon": "\u2713",
+   "riscv64_wheel": true,
+   "rise_registry": false
   },
   {
    "downloads": 5452816,
@@ -2871,15 +2879,7 @@
    "icon": "\u2717",
    "riscv64_wheel": false,
    "rise_registry": false
-  },
-  {
-   "downloads": 4553136,
-   "name": "pinecone",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
-   "riscv64_wheel": false,
-   "rise_registry": true
   }
  ],
- "last_update": "Monday, 21 December 2026, 10:05:05 UTC"
+ "last_update": "Tuesday, 22 December 2026, 10:05:30 UTC"
 }
